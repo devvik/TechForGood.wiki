@@ -7,6 +7,7 @@ Welcome to the TechForGood wiki! This is an idea list of things that can greatly
 
 * Sector: Energy
   * Small autonomous power generators (wind, solar, nuclear?)
+  * Energy Storage (eg battery technology)
 
 * Sector: Health
   * Prevention first approach
