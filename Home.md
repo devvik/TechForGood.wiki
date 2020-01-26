@@ -1,6 +1,9 @@
 Welcome to the TechForGood wiki! This is an idea list of things that can greatly improves lives, society & environment.
 
-Core principle: Distributed Systems (preferably Autonomous if possible)
+* Core principles
+  * Implement Distributed Systems (preferably Autonomous if possible)
+  * Aim for progress of humans (eg quality of life - health, education, safety, social-mobility)
+  * Aim for prevention of disasters for humans (eg against pollution, weather changes, pandemics, asteroids, wars)
 
 * Sector: Energy
   * Small autonomous power generators (wind, solar, nuclear?)
