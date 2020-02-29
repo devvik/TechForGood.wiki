@@ -12,6 +12,7 @@ Welcome to the TechForGood wiki! This is an idea list of things that can greatly
 
 * Theme: Health
   * Prevention first approach
+  * Drug development. Eg. #CureSPG50 [Hacking To Cure Michael](https://www.hackingtocuremichael.com/)
   * Medicines to all everywhere & fast - Drones?
   * Mobile labs - Drones?
 
